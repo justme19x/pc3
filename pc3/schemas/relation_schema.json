@@ -1,0 +1,42 @@
+[
+  {
+    "relation": "located_in",
+    "definition": "The subject business/place is located in the object location (city, area, street, neighborhood)."
+  },
+  {
+    "relation": "serves",
+    "definition": "The subject business/restaurant serves the object food, drink, or dish."
+  },
+  {
+    "relation": "offers",
+    "definition": "The subject business offers the object service, product, or option."
+  },
+  {
+    "relation": "has_feature",
+    "definition": "The subject business/place has the object feature, amenity, or characteristic."
+  },
+  {
+    "relation": "lacks_feature",
+    "definition": "The subject business/place does not have the object feature, amenity, or expected characteristic."
+  },
+  {
+    "relation": "has_issue",
+    "definition": "The subject business/service/item has the object problem, defect, or negative issue mentioned in the text."
+  },
+  {
+    "relation": "rated_as",
+    "definition": "The subject business/service/item is described or evaluated as the object quality/opinion phrase."
+  },
+  {
+    "relation": "priced_as",
+    "definition": "The subject business/item is described as having the object price level or cost characteristic."
+  },
+  {
+    "relation": "suitable_for",
+    "definition": "The subject business/place/item is suitable or recommended for the object audience, situation, or purpose."
+  },
+  {
+    "relation": "open_at_time",
+    "definition": "The subject business/place is open or available at the object time/date/time period."
+  }
+]
